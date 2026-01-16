@@ -1,0 +1,76 @@
+Defination 
+Hashmap also Called as an Data Structre 
+A HashMap in Java is a collection that stores data in key–value pairs.
+Each key is unique, and it is used to retrieve its corresponding value.
+HashMap is part of the Java Collections Framework and does not maintain insertion order (Means they are Unordered ).
+
+🧠 Key Points :
+Stores data as (key, value) pair
+Keys cannot be duplicated
+Values can be duplicated
+Allows one null key and multiple null values
+Faster data access using hashing
+
+🧩 Syntax of HashMap in Java
+HashMap<key(datatype), value(datatype)> hashmapName = new HashMap<>();
+
+Example :
+import java.util.HashMap;
+clss Hashing{
+ public static void main(String[] args){
+  HashMap<Integer, String> map = new HashMap<>();
+    map.put( 1, "INDIA"):    // put is used to add an key,value in map
+    map.put("CHAINA", 122);
+    map.put("US", 80);
+        
+    System.out.println(map); // {CHAINA=122, INDIA=120, US=80}  thats why they not maintain an Order they are Unordered while printing
+
+    // If we add an key, vlaue(Pair) again means same pair so they will update it Example 
+    map.put("US", 50); 
+    System.out.println(map);  // {CHAINA=122, INDIA=120, US=50} US value of exiting will get updated 
+
+    // Search in HashMap using 2 function :-
+      1. containsKey() // Search and Return an True else flase if key is not present 
+      2. get() // Search and return value or else Null
+
+     if(map.containsKey("INDIA")){
+            System.out.println("Key Contains or Key is Present ");
+        }else{
+            System.out.println("Key Not Contains or Key is not Present ");
+        }
+        // .get Example which only return an Value else return NULL if not present
+         System.out.println(map.get("INDIA")); //return an Value which is 120 else return NUll
+
+/*
+        // There are 2 diffrent ways to Iterate on an Array 
+          1. Normal for loop for(int i=0;  i<arr.length; i++){
+              }
+          2. Collection means having multiple Values called Array which Contains an Multiple Values
+              for loop where it will return an Values
+              for(int val : arr){
+              }
+
+          // Normal or Traditional for Loop Approch
+        int arr[] = {21,36,42};
+        for(int i=0; i<arr.length; i++){
+            System.out.print(arr[i]+" ");
+        }
+        System.out.println();
+        // OP : 21 36 42 
+        
+        // HashMap for Loop Approch
+        for(int val : arr){
+            System.out.print(val+" ");
+        }
+        System.out.println();
+        // OP : 21 36 42 
+  }
+}
+*/
+// Hashmap For Loop 
+// Sytax
+// Map.Entry<Integer, Integer> e : Map.entrySet(); basically it will first convert it into an Set then with the help of e they will Access an Key, value both at time
+
+
+ }
+}
