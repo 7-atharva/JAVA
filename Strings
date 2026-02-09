@@ -1,0 +1,66 @@
+Core Concepts Explained
+Strings in Java
+
+Strings are non-primitive data types that can store sequences of characters, including words, sentences, or individual characters.
+Java’s built-in String class (with a capital ‘S’) cannot be overridden by user-defined classes named String. The video uses a custom class named Strings to avoid confusion.
+String Declaration and Initialization
+
+Syntax: String variableName = "value";
+Strings can contain spaces without issues, making them ideal for storing sentences or phrases.
+Example: String fullName = "Tony Stark";
+Taking String Input from User
+
+Use the Scanner class to take input.
+For single-word input: scanner.next()
+For full-line input (including spaces): scanner.nextLine()
+Important distinction: next() reads input until the first space, while nextLine() reads the entire line.
+Key String Functions Demonstrated
+Function/Feature	Description	Usage Example
+concat() / +	Concatenates two strings	fullName = firstName + " " + lastName;
+length()	Returns length (number of characters)	int len = fullName.length();
+charAt(index)	Returns character at specified index	char c = fullName.charAt(0);
+compareTo()	Compares two strings lexicographically	int res = str1.compareTo(str2);
+substring(start, end)	Extracts part of a string from start index to end index (exclusive)	String sub = sentence.substring(0, 5);
+Important Details on String Operations
+Concatenation:
+Using the + operator, strings can be combined. Spaces or other characters can be inserted by including them as strings in the concatenation.
+
+Length Calculation:
+The .length() method counts all characters including spaces and special characters.
+
+Character Access:
+Using .charAt(index), characters can be accessed individually based on zero-based indexing.
+
+String Comparison with compareTo()
+
+Returns a positive number if the first string is lexicographically greater.
+Returns zero if both strings are equal.
+Returns a negative number if the first string is lexicographically smaller.
+Lexicographical order is based on Unicode values of characters, where ‘a’ < ‘b’, and so forth.
+Example: "hello".compareTo("world") returns negative because ‘h’ < ‘w’.
+Why Not Use == for String Comparison?
+
+== compares references, not content, leading to false negatives when comparing strings with identical content but different memory locations.
+Therefore, .compareTo() or .equals() methods should be used to compare string content.
+Substring Extraction
+The method .substring(startIndex, endIndex) extracts a portion of a string.
+endIndex is exclusive; the substring includes characters from startIndex up to but not including endIndex.
+Omitting endIndex extracts from startIndex to the end of the string.
+Example:
+"My name is Tony".substring(11) returns "Tony"
+"Tony Stark".substring(0, 4) returns "Tony"
+Additional Insights
+Strings are Immutable:
+Once created, a string cannot be changed. Any modification results in the creation of a new string object.
+
+To perform mutable string operations, Java provides classes like StringBuilder, which will be covered in subsequent lessons.
+
+The video emphasizes the importance of understanding string manipulation functions as they are frequently used in coding interviews and placement tests.
+
+
+Key Takeaways
+Always use .compareTo() or .equals() for string comparisons, not ==.
+Use next() for single-word input and nextLine() for full line input including spaces with Scanner.
+Strings are immutable; modifications create new strings.
+String methods like concat(), length(), charAt(), compareTo(), and substring() are fundamental for string manipulation in Java.
+Understanding string handling in Java is crucial for placement exams and real-world programming scenarios.
